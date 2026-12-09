@@ -108,7 +108,7 @@ export const QUICKSTART = [
   "nightaudit run --now",
 ].join("\n");
 
-export const GITHUB_URL = "https://github.com/kishormorol/nightaudit";
+export const GITHUB_URL = "https://github.com/frontsteplabs/nightaudit";
 
 /**
  * The package the install command actually installs.

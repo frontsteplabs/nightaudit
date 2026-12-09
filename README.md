@@ -1,6 +1,6 @@
 <div align="center">
 
-[![nightaudit — your repos, reviewed overnight; a stylized morning digest showing per-provider run budgets, tokens used, and findings surfaced](https://raw.githubusercontent.com/kishormorol/nightaudit/main/docs/hero.png)](https://pypi.org/project/nightshift-cli/)
+[![nightaudit — your repos, reviewed overnight; a stylized morning digest showing per-provider run budgets, tokens used, and findings surfaced](https://raw.githubusercontent.com/frontsteplabs/nightaudit/main/docs/hero.png)](https://pypi.org/project/nightshift-cli/)
 
 # nightaudit
 
@@ -9,11 +9,11 @@
 Put your idle Claude Code or Codex subscription to work — read-only reviews of
 your projects while you're busy, one digest every morning.
 
-![nightaudit's morning digest: a code_review of a sample repo turns up a SQL injection, a hardcoded secret, and a timing-unsafe compare — ranked by severity with a file:line, and how many tokens the review took](https://raw.githubusercontent.com/kishormorol/nightaudit/main/docs/demo.gif)
+![nightaudit's morning digest: a code_review of a sample repo turns up a SQL injection, a hardcoded secret, and a timing-unsafe compare — ranked by severity with a file:line, and how many tokens the review took](https://raw.githubusercontent.com/frontsteplabs/nightaudit/main/docs/demo.gif)
 
 [![PyPI](https://img.shields.io/pypi/v/nightshift-cli)](https://pypi.org/project/nightshift-cli/)
-[![license](https://img.shields.io/badge/license-MIT-blue)](https://github.com/kishormorol/nightaudit/blob/main/LICENSE)
-[![python](https://img.shields.io/badge/python-3.10%2B-blue)](https://github.com/kishormorol/nightaudit/blob/main/pyproject.toml)
+[![license](https://img.shields.io/badge/license-MIT-blue)](https://github.com/frontsteplabs/nightaudit/blob/main/LICENSE)
+[![python](https://img.shields.io/badge/python-3.10%2B-blue)](https://github.com/frontsteplabs/nightaudit/blob/main/pyproject.toml)
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.22800162-1682D4)](https://doi.org/10.5281/zenodo.22800162)
 
 **[Docs](https://nightshift-site-production.up.railway.app/docs)** · [Quick Start](https://nightshift-site-production.up.railway.app/docs/quick-start) · [Configuration](https://nightshift-site-production.up.railway.app/docs/configuration) · [CLI Reference](https://nightshift-site-production.up.railway.app/docs/cli-reference)
@@ -113,7 +113,7 @@ covered against a `FakeAdapter`, and the Claude Code adapter is tested with a
 mocked `subprocess`. No test ever shells out to a real AI CLI.
 
 The images on this page are generated from real captured output — see
-[docs/RECORDING.md](https://github.com/kishormorol/nightaudit/blob/main/docs/RECORDING.md) if you change what the CLI prints.
+[docs/RECORDING.md](https://github.com/frontsteplabs/nightaudit/blob/main/docs/RECORDING.md) if you change what the CLI prints.
 
 ## License
 

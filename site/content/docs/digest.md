@@ -43,7 +43,7 @@ per-run token count also shows on the line `nightaudit run` prints and in
 `nightaudit watch`. It is a measure, not a bill — nightaudit budgets in runs,
 not tokens — and Claude's figure includes cache reads, so it runs larger than a
 plain input-plus-output count. A run whose CLI reports no usage simply omits it.
-**[Here is that digest in full](https://github.com/kishormorol/nightaudit/blob/main/docs/sample-digest.md)** — a real one, not a
+**[Here is that digest in full](https://github.com/frontsteplabs/nightaudit/blob/main/docs/sample-digest.md)** — a real one, not a
 mock-up.
 
 Skipped and failed runs stay in the log. A run that didn't happen is

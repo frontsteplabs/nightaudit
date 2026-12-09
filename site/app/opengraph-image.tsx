@@ -240,7 +240,7 @@ export default async function OpengraphImage() {
                 whiteSpace: "nowrap",
               }}
             >
-              github.com/kishormorol/nightaudit
+              github.com/frontsteplabs/nightaudit
             </div>
           </div>
         </div>

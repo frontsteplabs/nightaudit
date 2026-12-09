@@ -36,7 +36,7 @@ documented for non-interactive runs — then this becomes worth writing:
 read-only with CLI permission flags, the second with a kernel sandbox. Either is
 acceptable. Asking the model nicely is not.
 
-https://github.com/kishormorol/nightaudit/issues
+https://github.com/frontsteplabs/nightaudit/issues
 """
 
 from __future__ import annotations

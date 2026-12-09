@@ -8,7 +8,7 @@ trusted to run at 3am.
 ## Setup
 
 ```bash
-git clone https://github.com/kishormorol/nightaudit
+git clone https://github.com/frontsteplabs/nightaudit
 cd nightaudit
 python -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev]"

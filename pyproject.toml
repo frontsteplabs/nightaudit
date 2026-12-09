@@ -50,11 +50,11 @@ nightaudit = "nightaudit.cli:main"
 nightshift = "nightaudit.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/kishormorol/nightaudit"
+Homepage = "https://github.com/frontsteplabs/nightaudit"
 Documentation = "https://nightshift-site-production.up.railway.app/docs"
-Source = "https://github.com/kishormorol/nightaudit"
-Changelog = "https://github.com/kishormorol/nightaudit/blob/main/CHANGELOG.md"
-Issues = "https://github.com/kishormorol/nightaudit/issues"
+Source = "https://github.com/frontsteplabs/nightaudit"
+Changelog = "https://github.com/frontsteplabs/nightaudit/blob/main/CHANGELOG.md"
+Issues = "https://github.com/frontsteplabs/nightaudit/issues"
 
 [tool.hatch.build.targets.sdist]
 # Allowlist, not excludes: the marketing site's node_modules is only ignored by a

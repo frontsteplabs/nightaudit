@@ -197,7 +197,7 @@ def _render_config(
     digest_dir: Path,
 ) -> str:
     lines: list[str] = [
-        "# nightaudit config — https://github.com/kishormorol/nightaudit",
+        "# nightaudit config — https://github.com/frontsteplabs/nightaudit",
         "# Edit freely; `nightaudit status` validates it.",
         "",
         "providers:",

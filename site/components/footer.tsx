@@ -9,7 +9,7 @@ export function Footer() {
           href={GITHUB_URL}
           className="transition-colors hover:text-fg-muted"
         >
-          github.com/kishormorol/nightaudit
+          github.com/frontsteplabs/nightaudit
         </a>
       </div>
     </footer>

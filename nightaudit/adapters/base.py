@@ -152,7 +152,7 @@ class StubAdapter:
     """Base for adapters that are documented but not yet implemented."""
 
     name: str = "stub"
-    help_wanted_url: str = "https://github.com/kishormorol/nightaudit/issues"
+    help_wanted_url: str = "https://github.com/frontsteplabs/nightaudit/issues"
 
     def available(self) -> bool:
         return False
